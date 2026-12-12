@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0d0d0f" />
+<title>Astra Standalone para Android</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #08080c;
+    --panel: #12121a;
+    --line: rgba(255,255,255,.08);
+    --text: #f4f4f8;
+    --muted: #9a9aab;
+    --accent: #e6258a;
+    --accent-2: #ff5bb0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, rgba(230,37,138,.18), transparent 60%),
+      radial-gradient(800px 500px at 100% 100%, rgba(80,60,255,.12), transparent 60%),
+      var(--bg);
+    color: var(--text);
+  }
+  .card {
+    width: 100%;
+    max-width: 460px;
+    background: linear-gradient(180deg, rgba(255,255,255,.035), transparent 40%), var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 22px 24px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .logo {
+    width: 64px; height: 64px;
+    border-radius: 18px;
+    display: block;
+    margin: 0 auto 16px;
+    box-shadow: 0 12px 30px rgba(230,37,138,.35);
+  }
+  h1 { margin: 0 0 6px; font-size: 22px; text-align: center; letter-spacing: -.3px; }
+  .sub { margin: 0 0 18px; text-align: center; color: var(--muted); font-size: 13px; line-height: 1.5; }
+  .features {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+    margin: 0 0 20px;
+  }
+  .features span {
+    padding: 5px 9px; border-radius: 999px; font-size: 10.5px; color: #f2bad8;
+    background: rgba(230,37,138,.1); border: 1px solid rgba(230,37,138,.22);
+  }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; padding: 16px 18px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, var(--accent-2), var(--accent));
+    color: #fff; text-decoration: none; font-weight: 700; font-size: 16px;
+    box-shadow: 0 14px 34px rgba(230,37,138,.32), inset 0 1px 0 rgba(255,255,255,.35);
+    transition: transform .12s ease, filter .12s ease;
+  }
+  .btn:active { transform: translateY(1px) scale(.995); filter: brightness(.95); }
+  .meta {
+    margin: 10px 0 22px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+  .steps li {
+    display: grid; grid-template-columns: 26px 1fr; gap: 10px;
+    font-size: 13px; line-height: 1.45; color: #d6d6e0;
+  }
+  .num {
+    width: 26px; height: 26px; border-radius: 8px;
+    display: grid; place-items: center;
+    background: rgba(230,37,138,.12);
+    border: 1px solid rgba(230,37,138,.28);
+    color: var(--accent-2); font-weight: 700; font-size: 12px;
+  }
+  .note {
+    margin-top: 20px; padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 11.5px; line-height: 1.5; text-align: center;
+  }
+  code { color: #ffd0e7; background: rgba(230,37,138,.1); padding: 1px 5px; border-radius: 5px; }
+  .hash { display: inline-block; margin-top: 6px; font-size: 10px; line-height: 1.4; word-break: break-all; }
+  .ver {
+    display: inline-block; vertical-align: middle; margin-left: 6px;
+    padding: 3px 8px; border-radius: 999px;
+    background: rgba(230,37,138,.16); border: 1px solid rgba(230,37,138,.32);
+    color: var(--accent-2); font-size: 11px; font-weight: 700; letter-spacing: .02em;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="icon-192.png" alt="Astra" width="64" height="64" />
+    <h1>Astra Standalone <span class="ver">v1.13</span></h1>
+    <p class="sub">Mythos, chat con Astra y música completa en tu teléfono.<br>Entra con Google. Sin PC. Modelos online.</p>
+
+    <div class="features">
+      <span>Login con Google</span>
+      <span>Chat con Astra</span>
+      <span>Personajes de Mythos</span>
+      <span>Canciones completas</span>
+      <span>Controles multimedia</span>
+      <span>5 fuentes de música</span>
+      <span>YouTube integrado</span>
+      <span>Descargas offline</span>
+      <span>Crossfade</span>
+      <span>Radios en vivo</span>
+      <span>Fotos y temas</span>
+      <span>Nombre de usuario</span>
+      <span>Editor de personajes</span>
+      <span>10 modelos gratis</span>
+      <span>Astra Overview</span>
+      <span>Tema automático</span>
+      <span>Música en el chat</span>
+      <span>Playlists persistentes</span>
+      <span>Saludos con párrafos</span>
+      <span>Ajustes del chat</span>
+      <span>Fuentes personalizadas</span>
+      <span>Signos de rol</span>
+      <span>Novedades en la app</span>
+      <span>Favoritos y etiquetas</span>
+      <span>Descargas con reintento</span>
+      <span>YouTube multi-instancia</span>
+      <span>Buscar y exportar chat</span>
+      <span>Recuerdos fijados</span>
+      <span>Radio infinita</span>
+      <span>Temporizador de sueño</span>
+      <span>Publicar desde el móvil</span>
+      <span>Sincronización</span>
+      <span>Diagnóstico</span>
+      <span>Lore por palabras clave</span>
+      <span>Elegir saludo inicial</span>
+      <span>Continuar respuesta</span>
+      <span>Playlists inteligentes</span>
+      <span>Letras y velocidad</span>
+      <span>Fijados y +18</span>
+      <span>Bloquear y reportar</span>
+      <span>Papelera</span>
+      <span>Copia cifrada</span>
+      <span>Exportar M3U</span>
+    </div>
+
+    <a class="btn" href="Astra-v1.13.apk" download="Astra-v1.13.apk">Descargar Astra-v1.13.apk</a>
+    <p class="meta">7,25 MB · Android 8.0 o superior · firma de depuración</p>
+
+    <ol class="steps">
+      <li><span class="num">1</span><span>Pulsa <strong>Descargar</strong>. Si Chrome avisa, elige <strong>Descargar de todos modos</strong>.</span></li>
+      <li><span class="num">2</span><span>Abre el archivo y permite <strong>Instalar apps desconocidas</strong> para Chrome si te lo pide.</span></li>
+      <li><span class="num">3</span><span>Abre Astra y pulsa <strong>Continuar con Google</strong>. El inicio de sesión se completa en el navegador y vuelve solo a la app.</span></li>
+      <li><span class="num">4</span><span>En <strong>Ajustes</strong>, pega tu clave gratuita de <strong>Gemini</strong> u <strong>OpenRouter</strong> y elige un modelo marcado como <strong>Gratis</strong>.</span></li>
+    </ol>
+
+    <p class="note">Si la descarga no empieza, abre directamente<br><a href="Astra-v1.13.apk"><code>Astra-v1.13.apk</code></a></p>
+    <p class="note" style="border-top:none;margin-top:8px;padding-top:0">SHA-256<br><code class="hash">803ECBE8253197D0CDCBBF45FA9ED8B02F91B75432019D2905CA7698F79D5498</code></p>
+  </main>
+</body>
+</html>
