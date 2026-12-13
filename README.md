@@ -3,7 +3,7 @@
 Página de descarga de **Astra v1.15** para Android.
 
 - APK: `Astra-v1.15.apk`
-- SHA-256: `AFA6DC75B3E58C0FB98418B50B77FE7865700944AE7DE6D746C33D015B6646A8`
+- SHA-256: `5496EB4D78027BB00B6B702432CEB032ED2FA2EBD57482EF82F357B0A96BAD7B`
 - Requiere Android 8.0 o superior.
 - Inicio de sesión con Google y modelos online (Gemini u OpenRouter).
 
