@@ -3,7 +3,7 @@
 Página de descarga de **Astra v1.14** para Android.
 
 - APK: `Astra-v1.14.apk`
-- SHA-256: `42AE0023D1FC5C3F7B9CE6D5569ABADF0779E54C22A27B2960ADBF33C9F5C330`
+- SHA-256: `F4919902E59B1F45C052FB73D63EF6B61793307E7D497C25E511AF19DC4948AF`
 - Requiere Android 8.0 o superior.
 - Inicio de sesión con Google y modelos online (Gemini u OpenRouter).
 
