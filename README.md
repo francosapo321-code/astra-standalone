@@ -1,9 +1,9 @@
 # Astra Standalone
 
-Página de descarga de **Astra v1.18** para Android.
+Página de descarga de **Astra v1.19** para Android.
 
-- APK: `Astra-v1.18.apk`
-- SHA-256: `CC7EB42C2122E76F86DD4F0BEB4A12CFC27522311E5FC93E1B3A3BD7EE46FE2A`
+- APK: `Astra-v1.19.apk`
+- SHA-256: `120476C3C452D74CD2449DEAFFE790677F42DA48D716051F0013A5A6769D7A0E`
 - Requiere Android 8.0 o superior.
 - Inicio de sesión con Google y modelos online (Gemini u OpenRouter).
 
