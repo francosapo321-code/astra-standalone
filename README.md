@@ -3,7 +3,7 @@
 Página de descarga de **Astra v1.19** para Android.
 
 - APK: `Astra-v1.19.apk`
-- SHA-256: `120476C3C452D74CD2449DEAFFE790677F42DA48D716051F0013A5A6769D7A0E`
+- SHA-256: `C5E08A4D4E0968903B24A0F85D407D0E8623C14B7594B67B305A7701054D0AB3`
 - Requiere Android 8.0 o superior.
 - Inicio de sesión con Google y modelos online (Gemini u OpenRouter).
 
