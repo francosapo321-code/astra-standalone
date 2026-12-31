@@ -1,9 +1,9 @@
 # Astra Standalone
 
-Página de descarga de **Astra v1.32** para Android.
+Página de descarga de **Astra v1.33** para Android.
 
-- APK: `Astra-v1.32.apk` (7,76 MB, 8.137.423 bytes)
-- SHA-256: `E14B4213FFFA32A1D7F409FBC5D771358F405C278F54B9BFE40EE10E798A92D9`
+- APK: `Astra-v1.33.apk` (7,80 MB, 8.178.455 bytes)
+- SHA-256: `45C4DF4CAD4C7817492CB88B0672FBB06918D5EC3F565E5F0F325B515020A0CC`
 - Requiere Android 8.0 o superior.
 - Inicio de sesión con Google y modelos online (Gemini u OpenRouter).
 
